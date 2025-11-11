@@ -1,0 +1,4 @@
+2025-11-11 17:36:15,075 -data ingestion -DEBUG - dada loaded from https://raw.githubusercontent.com/aninmath/Titanic_dataset_dvc_pipeline/refs/heads/main/experiments/Titanic-Dataset.csv
+2025-11-11 17:36:15,076 -data ingestion -DEBUG - file loaded
+2025-11-11 17:36:15,088 -data ingestion -DEBUG - parameter loaded from params.yaml
+2025-11-11 17:36:15,112 -data ingestion -DEBUG - train test data stored
